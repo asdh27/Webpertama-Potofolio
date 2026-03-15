@@ -197,7 +197,6 @@ footer {
 
     .logo:hover {
     color: #ffffff;
-    transform: var(--animasion-deg);
     }
 
     .btn-follow {
@@ -213,17 +212,12 @@ footer {
 
     .btn-follow:hover {
     background: white;
-    transform: var(--animasion-deg);
     }
 
     i {
     list-style-type: none; /* menghilangkan bulatan list */
     padding: 5px;
     transition: all 0.5s ease 0s;
-    }
-
-    li:hover {
-    transform: var(--animasion-deg);
     }
 
     a {
@@ -233,7 +227,6 @@ footer {
 
     a:hover {
     color: #ffffff;
-    transform: var(--animasion-deg);
     }
 
     .cards {
